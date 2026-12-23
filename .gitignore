@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+.idea/
+.vs/
+msbuild.log
+src/MediFamily.API/medifamily.db*
+**/appsettings.Development.json
